@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Shop Ayra's full skincare collection – Face Cleanser, Vitamin C Serum, Moisturizer, Sunscreen SPF 50, Night Repair Cream and Rose Water Toner. Natural, premium, dermatologist-approved." />
+    <meta name="keywords"
+        content="natural skincare products, vitamin C serum, glowing skin routine, premium skincare brand, face cleanser, sunscreen, night cream, rose water toner" />
+    <title>Ayra Skincare Products – Shop Our Full Collection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="page-transition"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Ay<span>ra</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <button class="cart-icon" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="container">
+            <p class="section-label">Our Collection</p>
+            <h1 class="section-title">Premium Skincare, Crafted for You</h1>
+            <p>Explore our complete range of natural, dermatologist-approved skincare products for a radiant glowing
+                skin routine.</p>
+        </div>
+    </section>
+
+    <!-- PRODUCTS GRID -->
+    <section style="padding:5rem 0;background:var(--cream);" aria-label="All Products">
+        <div class="container">
+
+            <!-- Filter Pills -->
+            <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:3rem;justify-content:center;"
+                class="reveal">
+                <button class="filter-btn btn-primary btn" onclick="filterProducts('all')" id="filter-all"
+                    style="padding:0.5rem 1.4rem;font-size:0.82rem;">All</button>
+                <button class="filter-btn btn-outline btn" onclick="filterProducts('cleanse')"
+                    style="padding:0.5rem 1.4rem;font-size:0.82rem;">Cleanse</button>
+                <button class="filter-btn btn-outline btn" onclick="filterProducts('treat')"
+                    style="padding:0.5rem 1.4rem;font-size:0.82rem;">Treat</button>
+                <button class="filter-btn btn-outline btn" onclick="filterProducts('hydrate')"
+                    style="padding:0.5rem 1.4rem;font-size:0.82rem;">Hydrate</button>
+                <button class="filter-btn btn-outline btn" onclick="filterProducts('protect')"
+                    style="padding:0.5rem 1.4rem;font-size:0.82rem;">Protect</button>
+            </div>
+
+            <div class="products-page-grid" id="products-grid">
+
+                <!-- 1. Face Cleanser -->
+                <article class="product-card reveal" data-category="cleanse" data-name="Radiant Face Cleanser"
+                    data-price="₹649"
+                    data-desc="A gentle, rose-infused foaming cleanser that removes impurities while preserving your skin's natural moisture barrier. Suitable for all skin types including sensitive."
+                    data-img="images/product-cleanser.png" data-tags="Gentle Formula, All Skin Types, Rose Infused"
+                    itemscope itemtype="https://schema.org/Product">
+                    <div class="product-image">
+                        <img src="images/product-cleanser.png" alt="Ayra Radiant Face Cleanser" itemprop="image"
+                            loading="lazy" />
+                        <span class="product-badge">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Radiant Face Cleanser</h3>
+                        <p class="product-desc">Gentle rose-infused formula that deeply cleanses while keeping skin soft
+                            and hydrated.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹799</del> ₹649</div>
+                            <button class="btn-cart add-to-cart" data-product="Radiant Face Cleanser">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Vitamin C Serum -->
+                <article class="product-card reveal" data-category="treat" data-name="Vitamin C Serum"
+                    data-price="₹1,199"
+                    data-desc="A potent 20% Vitamin C brightening serum that fades dark spots, evens skin tone, and delivers a radiant, lit-from-within glow. Dermatologist approved for all skin types."
+                    data-img="images/product-serum.png"
+                    data-tags="20% Vitamin C, Brightening, Anti-Aging, Dermatologist Tested" itemscope
+                    itemtype="https://schema.org/Product">
+                    <div class="product-image">
+                        <img src="images/product-serum.png" alt="Ayra Vitamin C Brightening Serum" itemprop="image"
+                            loading="lazy" />
+                        <span class="product-badge" style="background:linear-gradient(135deg,#F4A535,#F8C8DC);">Top
+                            Pick</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Vitamin C Serum</h3>
+                        <p class="product-desc">20% Vitamin C that brightens, evens tone and gives a radiant
+                            lit-from-within glow.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹1,499</del> ₹1,199</div>
+                            <button class="btn-cart add-to-cart" data-product="Vitamin C Serum">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Hydrating Moisturizer -->
+                <article class="product-card reveal" data-category="hydrate" data-name="Hydrating Moisturizer"
+                    data-price="₹849"
+                    data-desc="A rich yet lightweight hyaluronic acid-infused moisturizer that delivers 24-hour hydration. Locks in moisture for plump, dewy, fresh skin all day long without greasiness."
+                    data-img="images/product-moisturizer.png"
+                    data-tags="Hyaluronic Acid, 24hr Hydration, Lightweight, Oil-Free" itemscope
+                    itemtype="https://schema.org/Product">
+                    <div class="product-image">
+                        <img src="images/product-moisturizer.png" alt="Ayra Hydrating Moisturizer" itemprop="image"
+                            loading="lazy" />
+                        <span class="product-badge"
+                            style="background:linear-gradient(135deg,#B8A9E8,#E6E6FA);color:#5A3E99;">New</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Hydrating Moisturizer</h3>
+                        <p class="product-desc">Hyaluronic acid-infused for 24-hour plump, dewy, supple skin without
+                            greasiness.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹999</del> ₹849</div>
+                            <button class="btn-cart add-to-cart" data-product="Hydrating Moisturizer">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Sunscreen SPF 50 -->
+                <article class="product-card reveal" data-category="protect" data-name="Sunscreen SPF 50"
+                    data-price="₹749"
+                    data-desc="A lightweight, non-greasy SPF 50 PA++++ broad-spectrum sunscreen with zinc oxide and niacinamide. Protects against UVA, UVB and blue light. Leaves a natural, dewy finish."
+                    data-img="images/product-sunscreen.png" data-tags="SPF 50, PA++++, Blue Light Shield, No White Cast"
+                    itemscope itemtype="https://schema.org/Product">
+                    <div class="product-image">
+                        <img src="images/product-sunscreen.png" alt="Ayra Sunscreen SPF 50" itemprop="image"
+                            loading="lazy" />
+                        <span class="product-badge"
+                            style="background:linear-gradient(135deg,#6BCBA0,#CFFFE2);color:#2A6A50;">Must Have</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Sunscreen SPF 50</h3>
+                        <p class="product-desc">Lightweight PA++++ sunscreen protecting against UVA, UVB and blue light.
+                            Zero white cast.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹899</del> ₹749</div>
+                            <button class="btn-cart add-to-cart" data-product="Sunscreen SPF 50">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Night Repair Cream -->
+                <article class="product-card reveal" data-category="treat" data-name="Night Repair Cream"
+                    data-price="₹1,099"
+                    data-desc="An advanced retinol and peptide-infused night cream that repairs, firms and regenerates skin while you sleep. Wake up to visibly smoother, plumper and more youthful skin."
+                    data-img="images/product-night-cream.png"
+                    data-tags="Retinol, Peptides, Anti-Aging, Repair & Restore" itemscope
+                    itemtype="https://schema.org/Product">
+                    <div class="product-image">
+                        <img src="images/product-night-cream.png" alt="Ayra Night Repair Cream" itemprop="image"
+                            loading="lazy" />
+                        <span class="product-badge" style="background:linear-gradient(135deg,#3D2B3D,#6B3F6B);">Luxury
+                            Pick</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Night Repair Cream</h3>
+                        <p class="product-desc">Retinol &amp; peptide formula that firms and regenerates while you sleep
+                            for youthful skin.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹1,399</del> ₹1,099</div>
+                            <button class="btn-cart add-to-cart" data-product="Night Repair Cream">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Rose Water Toner -->
+                <article class="product-card reveal" data-category="hydrate" data-name="Rose Water Toner"
+                    data-price="₹549"
+                    data-desc="Pure, steam-distilled Kannauj rose water toner that balances skin pH, minimises pores, refreshes and deeply hydrates. Perfect for all skin types as a daily prep step."
+                    data-img="images/product-toner.jpg" data-tags="pH Balancing, Pore Minimising, Rose Water, Kannauj"
+                    itemscope itemtype="https://schema.org/Product">
+                    <div class="product-image" style="background:linear-gradient(135deg,#FFF0F5,#FFE8F2);">
+                        <img src="images/product-toner.jpg" alt="Ayra Rose Water Toner with fresh rose petals"
+                            itemprop="image" loading="lazy" />
+                        <span class="product-badge">Fan Fav</span>
+                        <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" itemprop="name">Rose Water Toner</h3>
+                        <p class="product-desc">Pure Kannauj rose water that balances pH, minimises pores and deeply
+                            refreshes skin.</p>
+                        <div class="product-footer">
+                            <div class="product-price"><del>₹699</del> ₹549</div>
+                            <button class="btn-cart add-to-cart" data-product="Rose Water Toner">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div><!-- /products-page-grid -->
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="reveal">
+                <p class="section-label" style="color:var(--rose);">Exclusive Offers</p>
+                <h2 class="section-title">Get 15% Off Your First Order</h2>
+                <p>Subscribe for skincare tips, new arrivals and members-only deals.</p>
+                <form class="newsletter-form" novalidate>
+                    <input type="email" placeholder="Enter your email" required aria-label="Email newsletter" />
+                    <button type="submit">Subscribe ✦</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">Ay<span style="color:var(--blush)">ra</span></a>
+                    <p>Premium natural skincare crafted for women who believe radiant skin is a form of self-love.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Pinterest"><i
+                                class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><span>📍</span><span>12 Rose Lane, Bandra West, Mumbai</span></li>
+                        <li><span>📞</span><span>+91 98765 43210</span></li>
+                        <li><span>✉️</span><span>hello@ayraskin.com</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 <a href="index.html">Ayra</a>. All Rights Reserved.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-label="Product details">
+        <div class="modal">
+            <div class="modal-image">
+                <img src="" alt="" />
+            </div>
+            <div class="modal-body">
+                <button class="modal-close" aria-label="Close modal">✕</button>
+                <h2 class="modal-name"></h2>
+                <p class="price modal-price"></p>
+                <p class="modal-desc"></p>
+                <div class="modal-tags"></div>
+                <button class="btn btn-primary modal-cart-btn add-to-cart" style="margin-top:auto;">
+                    <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Filter products
+        function filterProducts(category) {
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                const cat = card.dataset.category;
+                const show = category === 'all' || cat === category;
+                card.style.display = show ? '' : 'none';
+                card.style.opacity = show ? '1' : '0';
+                card.style.transform = show ? '' : 'scale(0.9)';
+            });
+
+            // Update button states
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('btn-primary');
+                btn.classList.add('btn-outline');
+            });
+            event.target.classList.remove('btn-outline');
+            event.target.classList.add('btn-primary');
+        }
+    </script>
+</body>
+
+</html>

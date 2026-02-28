@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Ayra – Premium natural skincare brand offering glowing skin routines. Dermatologist-approved, cruelty-free, paraben-free herbal beauty care products." />
+  <meta name="keywords"
+    content="natural skincare products, glowing skin routine, premium skincare brand, herbal beauty care, dermatologist-approved skincare" />
+  <title>Ayra – Glow with Grace | Premium Natural Skincare</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Icons via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* home-page specific tweaks */
+    .feature-card {
+      cursor: default;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ── Page Transition ─────────────────────── -->
+  <div class="page-transition"></div>
+
+  <!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Ay<span>ra</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+        <button class="cart-icon" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.82rem;">Shop Now</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-image-wrap">
+      <img src="images/gigi.webp" alt="Ayra brand ambassador with radiant, glowing skin" />
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">New Collection 2026</div>
+      <h1>Glow with <span>Grace</span></h1>
+      <p class="hero-desc">
+        Discover the art of radiant skin with Ayra's premium,
+        dermatologist-approved natural skincare. Pure ingredients.
+        Real results. Effortless glow.
+      </p>
+
+      <div class="hero-cta">
+        <a href="products.html" class="btn btn-primary" id="shop-now-btn">
+          <i class="fa-solid fa-bag-shopping"></i> Shop Now
+        </a>
+        <a href="products.html" class="btn btn-outline" id="explore-btn">
+          Explore Collection <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Natural</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">24+</span>
+          <span class="stat-label">Expert Formulas</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-dot"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     ABOUT PREVIEW
+══════════════════════════════════════════ -->
+  <section class="about-preview" id="about-preview" aria-label="About Ayra">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <img src="images/about-brand.jpg"
+            alt="Elegant woman with glowing natural skin surrounded by botanical skincare essentials" loading="lazy" />
+          <div class="about-accent"></div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Born from Nature,<br />Made for You</h2>
+          <p>
+            Ayra was founded on a simple belief: radiant skin should be effortless
+            and accessible. We handpick herbal ingredients from pristine origins,
+            crafting formulas that respect your skin and the earth.
+          </p>
+          <p>
+            Each product in our collection is dermatologically tested, cruelty-free,
+            and free from harmful parabens — because you deserve nothing but the best.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="icon">🌿</span> 100% Natural
+            </div>
+            <div class="about-feature">
+              <span class="icon">🐰</span> Cruelty-Free
+            </div>
+            <div class="about-feature">
+              <span class="icon">🧪</span> Dermatologist Tested
+            </div>
+            <div class="about-feature">
+              <span class="icon">✨</span> Paraben-Free
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-primary" style="margin-top:1rem;">
+            Our Full Story <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     FEATURED PRODUCTS
+══════════════════════════════════════════ -->
+  <section class="featured-products" id="featured" aria-label="Featured Products">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label">Best Sellers</p>
+        <h2 class="section-title">Our Cult Favourites</h2>
+        <p class="section-subtitle">
+          Loved by thousands — discover the Ayra products that deliver real,
+          visible results for glowing skin.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Card 1 -->
+        <article class="product-card reveal" data-name="Radiant Face Cleanser" data-price="₹649"
+          data-desc="A gentle, rose-infused foaming cleanser that removes impurities while preserving your skin's natural moisture barrier. Ideal for all skin types."
+          data-img="images/product-cleanser.png" data-tags="Gentle Formula, All Skin Types, Rose Infused" itemscope
+          itemtype="https://schema.org/Product">
+          <div class="product-image">
+            <img src="images/product-cleanser.png" alt="Ayra Radiant Face Cleanser bottle" itemprop="image"
+              loading="lazy" />
+            <span class="product-badge">Best Seller</span>
+            <button class="product-wishlist" aria-label="Add to wishlist" title="Wishlist">♡</button>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name" itemprop="name">Radiant Face Cleanser</h3>
+            <p class="product-desc" itemprop="description">
+              Gentle rose-infused formula that cleanses deep while keeping skin soft.
+            </p>
+            <div class="product-footer">
+              <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <del itemprop="price">₹799</del>
+                <span>₹649</span>
+              </div>
+              <button class="btn-cart add-to-cart" data-product="Radiant Face Cleanser"
+                aria-label="Add Radiant Face Cleanser to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card reveal" data-name="Vitamin C Serum" data-price="₹1,199"
+          data-desc="A potent 20% Vitamin C brightening serum that fades dark spots, evens skin tone, and delivers a radiant, lit-from-within glow. Dermatologist approved."
+          data-img="images/product-serum.png" data-tags="20% Vitamin C, Brightening, Anti-Aging" itemscope
+          itemtype="https://schema.org/Product">
+          <div class="product-image">
+            <img src="images/product-serum.png" alt="Ayra Vitamin C Brightening Serum dropper bottle" itemprop="image"
+              loading="lazy" />
+            <span class="product-badge" style="background:linear-gradient(135deg,#F4A535,#F8C8DC);">Top Pick</span>
+            <button class="product-wishlist" aria-label="Add to wishlist" title="Wishlist">♡</button>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name" itemprop="name">Vitamin C Serum</h3>
+            <p class="product-desc" itemprop="description">
+              20% Vitamin C that brightens, evens tone and gives a lit-from-within glow.
+            </p>
+            <div class="product-footer">
+              <div class="product-price">
+                <del>₹1,499</del>
+                <span>₹1,199</span>
+              </div>
+              <button class="btn-cart add-to-cart" data-product="Vitamin C Serum"
+                aria-label="Add Vitamin C Serum to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card reveal" data-name="Hydrating Moisturizer" data-price="₹849"
+          data-desc="A rich yet lightweight hyaluronic acid-infused moisturizer that delivers 24-hour hydration. Locks in moisture for plump, dewy, fresh skin all day."
+          data-img="images/product-moisturizer.png" data-tags="Hyaluronic Acid, 24hr Hydration, Lightweight" itemscope
+          itemtype="https://schema.org/Product">
+          <div class="product-image">
+            <img src="images/product-moisturizer.png" alt="Ayra Hydrating Moisturizer jar in lavender packaging"
+              itemprop="image" loading="lazy" />
+            <span class="product-badge"
+              style="background:linear-gradient(135deg,#B8A9E8,#E6E6FA);color:#5A3E99;">New</span>
+            <button class="product-wishlist" aria-label="Add to wishlist" title="Wishlist">♡</button>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name" itemprop="name">Hydrating Moisturizer</h3>
+            <p class="product-desc" itemprop="description">
+              Hyaluronic acid-infused for 24-hour plump, dewy, supple skin.
+            </p>
+            <div class="product-footer">
+              <div class="product-price">
+                <del>₹999</del>
+                <span>₹849</span>
+              </div>
+              <button class="btn-cart add-to-cart" data-product="Hydrating Moisturizer"
+                aria-label="Add Hydrating Moisturizer to cart">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center reveal" style="margin-top:3rem;">
+        <a href="products.html" class="btn btn-outline">
+          View All Products <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     THE AYRA RITUAL
+══════════════════════════════════════════ -->
+  <section class="ritual-section" aria-label="The Ayra Ritual">
+    <div class="ritual-bg-orb ritual-orb-1" aria-hidden="true"></div>
+    <div class="ritual-bg-orb ritual-orb-2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label">Daily Ritual</p>
+        <h2 class="section-title">Three Steps to Radiance</h2>
+        <p class="section-subtitle">
+          The Ayra routine is elegantly simple — a curated sequence of premium formulas
+          that work in harmony to deliver visible, lasting results.
+        </p>
+      </div>
+
+      <div class="ritual-steps">
+        <div class="ritual-step reveal">
+          <div class="ritual-step-number">01</div>
+          <div class="ritual-icon-wrap">
+            <span class="ritual-icon">🌿</span>
+          </div>
+          <h3>Cleanse</h3>
+          <p>Begin with our rose-infused Face Cleanser to gently sweep away impurities and prep your canvas for what's
+            next.</p>
+          <a href="products.html" class="ritual-link">Shop Cleansers <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="ritual-connector" aria-hidden="true">
+          <div class="ritual-line"></div>
+          <i class="fa-solid fa-arrow-right ritual-arrow"></i>
+        </div>
+
+        <div class="ritual-step reveal">
+          <div class="ritual-step-number">02</div>
+          <div class="ritual-icon-wrap">
+            <span class="ritual-icon">✨</span>
+          </div>
+          <h3>Treat</h3>
+          <p>Layer on our Vitamin C Serum or Night Repair Cream — potent actives that target dark spots, fine lines and
+            dullness.</p>
+          <a href="products.html" class="ritual-link">Shop Treatments <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="ritual-connector" aria-hidden="true">
+          <div class="ritual-line"></div>
+          <i class="fa-solid fa-arrow-right ritual-arrow"></i>
+        </div>
+
+        <div class="ritual-step reveal">
+          <div class="ritual-step-number">03</div>
+          <div class="ritual-icon-wrap">
+            <span class="ritual-icon">💧</span>
+          </div>
+          <h3>Protect</h3>
+          <p>Seal in the goodness with our Hydrating Moisturizer or SPF 50 Sunscreen, locking in moisture and shielding
+            your glow.</p>
+          <a href="products.html" class="ritual-link">Shop Protection <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="ritual-cta reveal">
+        <a href="products.html" class="btn btn-primary">
+          <i class="fa-solid fa-bag-shopping"></i> Shop the Ritual
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     WHY CHOOSE AYRA
+══════════════════════════════════════════ -->
+  <section class="why-ayra" aria-label="Why Choose Ayra">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label">Why Ayra</p>
+        <h2 class="section-title">The Promise We Keep</h2>
+        <p class="section-subtitle">
+          Every Ayra product is crafted with intention — for your skin,
+          your wellbeing and the planet.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌿</div>
+          <h3>Natural Ingredients</h3>
+          <p>Sourced from certified organic farms worldwide for maximum purity and potency.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🧬</div>
+          <h3>Dermatologically Tested</h3>
+          <p>Every formula is clinically tested by dermatologists for safety and efficacy.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🐰</div>
+          <h3>Cruelty-Free</h3>
+          <p>Ayra is proudly certified cruelty-free. No animal testing — ever.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🚫</div>
+          <h3>Paraben-Free</h3>
+          <p>Zero harmful parabens, sulphates, or synthetic fragrances in any of our products.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     NEWSLETTER
+══════════════════════════════════════════ -->
+  <section class="newsletter" aria-label="Newsletter">
+    <div class="container">
+      <div class="reveal">
+        <p class="section-label" style="color:var(--rose);">Stay Glowing</p>
+        <h2 class="section-title">Join the Ayra Circle</h2>
+        <p>Get 15% off your first order + exclusive skincare tips, new launches and members-only offers.</p>
+
+        <form class="newsletter-form" id="newsletter-form" novalidate aria-label="Email newsletter signup">
+          <input type="email" id="newsletter-email" placeholder="Your email address"
+            aria-label="Email address for newsletter" required />
+          <button type="submit" aria-label="Subscribe to newsletter">
+            Subscribe ✦
+          </button>
+        </form>
+
+        <p style="font-size:0.78rem;color:var(--text-light);margin-top:0.8rem;">
+          No spam, ever. Unsubscribe anytime.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+  <footer aria-label="Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Ay<span style="color:var(--blush)">ra</span></a>
+          <p>
+            Premium natural skincare crafted for women who believe
+            radiant skin is a form of self-love.
+          </p>
+          <div class="social-icons" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram" title="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook" title="Facebook"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="Pinterest" title="Pinterest"><i
+                class="fa-brands fa-pinterest-p"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube" title="YouTube"><i
+                class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <span>📍</span>
+              <span>12 Rose Lane, Bandra West, Mumbai – 400050</span>
+            </li>
+            <li>
+              <span>📞</span>
+              <span>+91 98765 43210</span>
+            </li>
+            <li>
+              <span>✉️</span>
+              <span>hello@ayraskin.com</span>
+            </li>
+            <li>
+              <span>⏰</span>
+              <span>Mon – Sat, 10 AM – 7 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a href="index.html">Ayra</a>. All Rights Reserved. Crafted with ♥</p>
+        <p>
+          <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+          <a href="#">Terms of Use</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal">
+      <div class="modal-image">
+        <img src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <button class="modal-close" aria-label="Close modal">✕</button>
+        <h2 class="modal-name"></h2>
+        <p class="price modal-price"></p>
+        <p class="modal-desc"></p>
+        <div class="modal-tags"></div>
+        <button class="btn btn-primary modal-cart-btn add-to-cart" style="margin-top:auto;" aria-label="Add to cart">
+          <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
